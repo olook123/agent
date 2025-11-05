@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: code-generation-backend
+
+server:
+  port: 8123
+  servlet:
+    context-path: /api
+
+#springdoc-openai
+springdoc:
+  group-configs:
+    - group: 'default'
+      paths-to-match: '/**'
+      packages-to-scan: com.example.codegeneration.controller
+#knife4j
+knife4j:
+  enable: true
+  setting:
+    language: zh_cn
